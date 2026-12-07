@@ -7687,8 +7687,8 @@
 </description>
     <price>155.06</price>
     <currency>RON</currency>
-    <amount>1</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/1df5be4cd25074cc685af7e9d2a1d5c1.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/f2489b342d22ec3ceaae75866ce49dda.jpg</url>
@@ -7891,7 +7891,7 @@
 </description>
     <price>93.82</price>
     <currency>RON</currency>
-    <amount>32</amount>
+    <amount>30</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/eea931a3bcd5088bb7ad6343f44d0c39.jpg</url>
@@ -8095,8 +8095,8 @@
 </description>
     <price>155.06</price>
     <currency>RON</currency>
-    <amount>1</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/009cecab33af426bffba5d101d9f56ac.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/7777e51825934415b9934f4d82ae19e7.jpg</url>
@@ -8136,7 +8136,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Cum se pregătesc bilele gel?&lt;/strong&gt;&lt;br&gt;Se pun bilele în 300 ml apă și se așteaptă 3-4 ore; diametrul final ar trebui să fie 7-8 mm.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Pistolul necesită baterii suplimentare?&lt;/strong&gt;&lt;br&gt;Nu, produsul include acumulator Li-ion și cablu USB pentru încărcare.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Este potrivit pentru tineri?&lt;/strong&gt;&lt;br&gt;Conform sursei, este recomandat pentru persoane de la 14 ani.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce accesorii sunt incluse în set?&lt;/strong&gt;&lt;br&gt;Setul include amortizor, lunetă, laser, 300 bile gata, 3000 bile pentru preparare, acumulator, cablu USB și ochelari de protecție.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este materialul produsului?&lt;/strong&gt;&lt;br&gt;Produsul este fabricat din ABS (conform descrierii).&lt;/p&gt;</description>
     <price>125.14</price>
     <currency>RON</currency>
-    <amount>27</amount>
+    <amount>25</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/8943189414f49ef1b9e3426a456e6227.png</url>
@@ -10386,7 +10386,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Funcționează pe baterie?&lt;/strong&gt;&lt;br&gt;Da, este alimentat de o baterie 500mAh 6.0V reîncărcabilă prin USB.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce tip de bile se folosește?&lt;/strong&gt;&lt;br&gt;Bile gel biodegradabile și netoxice, pregătite în apă, diametru 7-8 mm.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Este inclus un amortizor și laser?&lt;/strong&gt;&lt;br&gt;Da, setul conține un amortizor demontabil și un laser cu iluminare albastră.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Câte bile sunt incluse?&lt;/strong&gt;&lt;br&gt;3000 bile de gel sunt incluse în set.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sunt incluse accesorii de protecție?&lt;/strong&gt;&lt;br&gt;Da, setul include ochelari de protecție.&lt;/p&gt;</description>
     <price>296.02</price>
     <currency>RON</currency>
-    <amount>87</amount>
+    <amount>86</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/8388de41f645cf7d3564dbbc9acaca66.jpg</url>
@@ -10427,7 +10427,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Funcționează pe baterie?&lt;/strong&gt;&lt;br&gt;Da, este alimentat de o baterie 500mAh 6.0V reîncărcabilă prin USB.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce tip de bile se folosește?&lt;/strong&gt;&lt;br&gt;Bile gel biodegradabile și netoxice, pregătite în apă, diametru 7-8 mm.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Este inclus un amortizor și laser?&lt;/strong&gt;&lt;br&gt;Da, setul conține un amortizor demontabil și un laser cu iluminare albastră.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Câte bile sunt incluse?&lt;/strong&gt;&lt;br&gt;3000 bile de gel sunt incluse în set.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sunt incluse accesorii de protecție?&lt;/strong&gt;&lt;br&gt;Da, setul include ochelari de protecție.&lt;/p&gt;</description>
     <price>296.02</price>
     <currency>RON</currency>
-    <amount>87</amount>
+    <amount>86</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/d4881c4793d9d02402c6c8bad75d51ec.jpg</url>
@@ -14861,7 +14861,7 @@
 </description>
     <price>101.65</price>
     <currency>RON</currency>
-    <amount>96</amount>
+    <amount>95</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/65569525fa8c2f1b5996ea37e192a805.jpg</url>
@@ -20075,7 +20075,7 @@
 </description>
     <price>65.87</price>
     <currency>RON</currency>
-    <amount>6</amount>
+    <amount>5</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/4dbf51d7b315fdc9eff49da5e7e97306.jpg</url>
@@ -22082,9 +22082,9 @@
 &lt;/section&gt;
 
 </description>
-    <price>117.31</price>
+    <price>125.14</price>
     <currency>RON</currency>
-    <amount>70</amount>
+    <amount>69</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/5971e9a58766874eb44efd3d2083f2df.jpg</url>
@@ -23539,7 +23539,7 @@
 </description>
     <price>109.48</price>
     <currency>RON</currency>
-    <amount>34</amount>
+    <amount>32</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/b776cb7ff342ef5a3fe3917b14307d85.png</url>
@@ -49634,7 +49634,7 @@
 </description>
     <price>170.72</price>
     <currency>RON</currency>
-    <amount>48</amount>
+    <amount>47</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/480a388bf3a691252d52980c225db026.jpg</url>
@@ -50797,7 +50797,7 @@
 </description>
     <price>132.98</price>
     <currency>RON</currency>
-    <amount>3</amount>
+    <amount>2</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/edd76aeb0e7656507029fbcb6e372a28.jpg</url>
@@ -56003,7 +56003,7 @@
 &lt;/section&gt;</description>
     <price>117.31</price>
     <currency>RON</currency>
-    <amount>24</amount>
+    <amount>23</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/72546e1874998188277b97983dd89a9f.jpg</url>
@@ -56865,7 +56865,7 @@
 &lt;/section&gt;</description>
     <price>93.82</price>
     <currency>RON</currency>
-    <amount>75</amount>
+    <amount>74</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/3059422b6d5d3a46b0a36d4bf8c755bd.jpg</url>
@@ -60343,7 +60343,7 @@
 </description>
     <price>78.16</price>
     <currency>RON</currency>
-    <amount>7</amount>
+    <amount>6</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/be7e64a6735a1686af356f76c603e99a.jpg</url>
@@ -62806,7 +62806,7 @@
 </description>
     <price>57.49</price>
     <currency>RON</currency>
-    <amount>13</amount>
+    <amount>12</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/a9c15111f15b67cc40eb152a35519ccc.jpg</url>
@@ -106204,7 +106204,7 @@
 &lt;p&gt;Cățel Husky interactiv pe lesă, 26 cm, funcții realiste (mers, lătrat, mișcare coadă), control prin buton pe lesă; necesită 3x AA (neincluse).&lt;/p&gt;</description>
     <price>140.81</price>
     <currency>RON</currency>
-    <amount>3</amount>
+    <amount>1</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -107898,7 +107898,7 @@
 &lt;p&gt;Locomotivă electrică jucărie cu funcție de așezare a pieselor domino, lumină și sunet, funcționare automată sau manuală, alimentare 2x AA.&lt;/p&gt;</description>
     <price>78.30</price>
     <currency>RON</currency>
-    <amount>15</amount>
+    <amount>14</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
