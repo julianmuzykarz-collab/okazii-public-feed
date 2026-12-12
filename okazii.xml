@@ -583,8 +583,8 @@
 </description>
     <price>131.83</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>5</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/cc3d060897996e4455e61b137b284f13.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/217327aed0d0997ed0e3e333c4cbe596.jpg</url>
@@ -1680,7 +1680,7 @@
 </description>
     <price>108.54</price>
     <currency>RON</currency>
-    <amount>1</amount>
+    <amount>5</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/cf0fef7263252b1d80cc11e4d4b7faf0.jpg</url>
@@ -6165,7 +6165,7 @@
 </description>
     <price>77.48</price>
     <currency>RON</currency>
-    <amount>2</amount>
+    <amount>1</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/761c58ff0a03bc3484e40f735c89c254.jpg</url>
@@ -13732,7 +13732,7 @@
 </description>
     <price>93.01</price>
     <currency>RON</currency>
-    <amount>48</amount>
+    <amount>89</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/43d60d082aed01d68e9b49c694bcf350.jpg</url>
@@ -14367,9 +14367,9 @@
 &lt;/section&gt;
 
 </description>
-    <price>95.36</price>
+    <price>108.54</price>
     <currency>RON</currency>
-    <amount>3</amount>
+    <amount>13</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/f30a97c8e76c3e05f895f5b1c5d4216a.png</url>
@@ -14397,6 +14397,7 @@
     <sku>YY3040C beżowy</sku>
     <gtin>5905249818292</gtin>
     <subtitle>Câine interactiv cu lesă – jucărie educativă Câine interactiv cu lesă – jucărie educativă ⭐Distracți</subtitle>
+    <discount_price>105.79</discount_price>
   </auction>
   <auction>
     <uniqueId>675-1108359917</uniqueId>
@@ -16212,7 +16213,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Ce tip de bile folosește?&lt;/strong&gt;&lt;br&gt;Bile de gel biodegradabile, diametru menționat 7–8 mm; se prepară prin hidratare 3–4 ore.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Este inclus un acumulator și cum se încarcă?&lt;/strong&gt;&lt;br&gt;Da, setul include acumulator și cablu USB pentru încărcare.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce accesorii sunt incluse?&lt;/strong&gt;&lt;br&gt;Lunetă, amortizor, două încărcătoare pentru bile (clasic și disc), ochelari de protecție, acumulator și cablu USB.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Se poate folosi în mod automat?&lt;/strong&gt;&lt;br&gt;Da, produsul are mod automat confirmat în descriere.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Există recomandări de siguranță?&lt;/strong&gt;&lt;br&gt;Nu se țintește spre oameni sau animale; setul include ochelari de protecție.&lt;/p&gt;</description>
     <price>200.31</price>
     <currency>RON</currency>
-    <amount>55</amount>
+    <amount>54</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/a2c4cc5508d403b22a6b0b05bafcabe0.png</url>
@@ -19632,8 +19633,8 @@
 </description>
     <price>77.48</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>5</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/b27bace36b483f77e09652ce02171bf5.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/016a685166905d15112926a508a38710.jpg</url>
@@ -20077,7 +20078,7 @@
 </description>
     <price>65.09</price>
     <currency>RON</currency>
-    <amount>2</amount>
+    <amount>14</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/4dbf51d7b315fdc9eff49da5e7e97306.jpg</url>
@@ -20137,8 +20138,8 @@
 </description>
     <price>60.19</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>7</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/b2e2d885ae440a71053e8d6edbd6f6b3.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/c8c348821d57a6d7d337be0702f9b7d2.jpg</url>
@@ -20221,8 +20222,8 @@
 </description>
     <price>46.58</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>18</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/c1104423a3486b51bf6cd423d93f9863.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/0b78edbc2a771c2c17b1e440c096667c.jpg</url>
@@ -22352,7 +22353,7 @@
 </description>
     <price>93.01</price>
     <currency>RON</currency>
-    <amount>48</amount>
+    <amount>89</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/f5e1bf4843b005d306b973d9da4f23d8.png</url>
@@ -24399,8 +24400,8 @@
 </description>
     <price>100.78</price>
     <currency>RON</currency>
-    <amount>1</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/0c8438769bdbb771be427b8e4004499a.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/c7ad368b4467c87b2c14b06305aa4a0e.jpg</url>
@@ -24630,8 +24631,8 @@
 </description>
     <price>93.50</price>
     <currency>RON</currency>
-    <amount>1</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/f6988f02e1cafa8d0e9d50ac3d5853e8.png</url>
       <url>https://upload.cdn.baselinker.com/products/18310/ef3df73e35af86deab1bc0e34c446bc0.png</url>
@@ -40707,7 +40708,7 @@
 </description>
     <price>138.20</price>
     <currency>RON</currency>
-    <amount>5</amount>
+    <amount>10</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/8e53344ce1a1e1acb55c1072090f57cd.jpg</url>
@@ -42983,7 +42984,7 @@
 </description>
     <price>122.67</price>
     <currency>RON</currency>
-    <amount>29</amount>
+    <amount>27</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/e58d5c8e6c259b0d442f8a5570d49a99.jpg</url>
@@ -44508,7 +44509,7 @@
 &lt;/section&gt;</description>
     <price>85.91</price>
     <currency>RON</currency>
-    <amount>16</amount>
+    <amount>15</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/e572319b08c9145536624d610bf3ef96.jpg</url>
@@ -44627,7 +44628,7 @@
 </description>
     <price>124.07</price>
     <currency>RON</currency>
-    <amount>30</amount>
+    <amount>27</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/852bb835462eb6f5654276a8854066c9.jpg</url>
@@ -45498,8 +45499,8 @@
 </description>
     <price>186.18</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>2</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/770aa990d8bd9dd9892d2856132db87f.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/170f435b0a21df2843beae10854d0447.jpg</url>
@@ -45857,7 +45858,7 @@
 </description>
     <price>102.54</price>
     <currency>RON</currency>
-    <amount>8</amount>
+    <amount>7</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/e833bc76b6bcad4e15c654bd9acd7a99.jpg</url>
@@ -47090,7 +47091,7 @@
 &lt;/section&gt;</description>
     <price>184.78</price>
     <currency>RON</currency>
-    <amount>23</amount>
+    <amount>22</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/2a236bdeb3b93c11758b373cc6e198aa.jpg</url>
@@ -48963,8 +48964,8 @@
 &lt;/section&gt;</description>
     <price>77.48</price>
     <currency>RON</currency>
-    <amount>1</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/a1947a42b2b03bc68f041a975ffb2c27.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/c2a144599fc960bc3cbed71f3bcb9d06.jpg</url>
@@ -64019,8 +64020,8 @@
 </description>
     <price>58.67</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>6</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/fbe3743f9073872ef7c28c33e4aba37e.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/d2d2380851bcbbc784c28779acbdd4c0.jpg</url>
@@ -65851,8 +65852,8 @@
 &lt;/section&gt;</description>
     <price>61.70</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>28</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/7f3ad66015eed0e073e3c2698d422a24.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/fc6ce67bfb379b0423b2810477bba6bf.jpg</url>
@@ -68055,7 +68056,7 @@
 </description>
     <price>57.54</price>
     <currency>RON</currency>
-    <amount>17</amount>
+    <amount>36</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/dedba9f90bb80727642bd40991e964a5.jpg</url>
@@ -92604,10 +92605,10 @@
 &lt;/section&gt;
 
 </description>
-    <price>122.67</price>
+    <price>155.26</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>3</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/46564ecc7e4dd47127bc50268f1a1942.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/13e5cf98a6294d4cd857cbf4ba876e76.jpg</url>
@@ -92632,6 +92633,7 @@
     <sku>PIES 8117 CIEMNY</sku>
     <gtin>5907182913331</gtin>
     <subtitle>CÂINE INTERACTIV CU LESĂ – SE PLIMBĂ ȘI LATRĂ – JUCĂRIE DRĂGUȚĂ ȘI MOALE Copilul dumneavoastră iubeș</subtitle>
+    <discount_price>134.07</discount_price>
   </auction>
   <auction>
     <uniqueId>675-1278685679</uniqueId>
@@ -92821,7 +92823,7 @@
 </description>
     <price>120.96</price>
     <currency>RON</currency>
-    <amount>21</amount>
+    <amount>19</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/8b358a84df5928d21ea899a9513ddfd7.jpg</url>
@@ -94821,7 +94823,7 @@
 </description>
     <price>77.48</price>
     <currency>RON</currency>
-    <amount>11</amount>
+    <amount>35</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/a5f082e82e76b334acd0490541b5c6a0.jpg</url>
@@ -94920,10 +94922,10 @@
 		&lt;/section&gt;
 	&lt;/div&gt;
 &lt;/section&gt;</description>
-    <price>122.67</price>
+    <price>139.60</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>9</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/a52ef33621552a6db7e6487a8b41d02c.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/0b58cc864722df5a870ac489526f30ab.jpg</url>
@@ -95224,9 +95226,9 @@
 		&lt;/section&gt;
 	&lt;/div&gt;
 &lt;/section&gt;</description>
-    <price>122.67</price>
+    <price>139.60</price>
     <currency>RON</currency>
-    <amount>2</amount>
+    <amount>11</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/351792b51ae90fd3de048e742c84e012.jpg</url>
@@ -96202,7 +96204,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Ce calibru folosește produsul?&lt;/strong&gt;&lt;br&gt;6 mm (bile BB 6 mm din plastic sau cauciuc).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce tip de propulsie are?&lt;/strong&gt;&lt;br&gt;Mecanism cu arc — 1 năcângere = 1 foc.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce este inclus în pachet?&lt;/strong&gt;&lt;br&gt;Pușcă/pistol, încărcător pentru bile, țintă, laser și lunetă, amortizor, bipod rabatabil, set start de bile și 800 bile incluse.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este raza și viteza de ieșire menționate?&lt;/strong&gt;&lt;br&gt;Viteza menționată este 200 FPS, iar raza indicată 25-30 m (conform descrierii sursei).&lt;/p&gt;</description>
     <price>93.01</price>
     <currency>RON</currency>
-    <amount>97</amount>
+    <amount>95</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -96233,7 +96235,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Sunt incluse bilele?&lt;/strong&gt;&lt;br&gt;Da — 800 bucăți bile din plastic BB 6 mm sunt incluse.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce materiale are replica?&lt;/strong&gt;&lt;br&gt;Zăvorul și corpul sunt din metal; încărcătorul și trăgaciul sunt din ABS.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce tip de propulsie folosește?&lt;/strong&gt;&lt;br&gt;Are propulsie cu arc, necesitând armarea după fiecare foc.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este viteza și raza aproximativă?&lt;/strong&gt;&lt;br&gt;Viteza la gură este aprox. 160 FPS; raza de acțiune aprox. 20-25 m.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce dimensiuni și greutate are?&lt;/strong&gt;&lt;br&gt;Lungime 18 cm, înălțime 12,5 cm, greutate 400 g.&lt;/p&gt;</description>
     <price>105.43</price>
     <currency>RON</currency>
-    <amount>2</amount>
+    <amount>8</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -96603,8 +96605,8 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Este pistolul/pușca sigură?&lt;/strong&gt;&lt;br&gt;Conform descrierii, folosește bile gel biodegradabile; producătorul afirmă că nu provoacă leziuni și nu lasă urme.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sunt bilele reutilizabile?&lt;/strong&gt;&lt;br&gt;Nu; bilele se descompun la impact, dar pot fi pregătite altele noi.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Cât ține acumulatorul?&lt;/strong&gt;&lt;br&gt;Depinde de intensitatea utilizării; produsul menționează funcționare până la câteva ore.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Pot folosi alte tipuri de bile?&lt;/strong&gt;&lt;br&gt;Producătorul recomandă folosirea doar a bilelor gel cu diametrul 7-8 mm.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce trebuie pentru a pregăti bilele gel?&lt;/strong&gt;&lt;br&gt;Se toarnă până la 300 ml apă și după 3-4 ore bilele sunt gata; diametrul trebuie să fie 7-8 mm.&lt;/p&gt;</description>
     <price>85.91</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>6</amount>
+    <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
       <url>https://imge.pl/p/332695/n/c61d7ffb0ff60b208a966fe3889545af.jpg</url>
@@ -97030,7 +97032,7 @@
 &lt;p&gt;Jucărie interactivă în formă de găină care se deplasează singură, emite melodii, luminează și depune ouă; funcționează pe 3 baterii AA (neincluse) și este recomandată copiilor de peste 3 ani.&lt;/p&gt;</description>
     <price>52.77</price>
     <currency>RON</currency>
-    <amount>87</amount>
+    <amount>83</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -97671,7 +97673,7 @@
 &lt;p&gt;Volan interactiv educativ pentru joacă tip curse, cu efecte sonore multiple, reglaj de dificultate și prindere sigură prin ventuze; funcționează pe 3×AA (baterii neincluse).&lt;/p&gt;</description>
     <price>200.31</price>
     <currency>RON</currency>
-    <amount>51</amount>
+    <amount>49</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -98143,8 +98145,8 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Ce tip de muniție folosește?&lt;/strong&gt;&lt;br&gt;Bile plastice 6 mm (BB) conform descrierii produsului.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce alimentare/propulsie are pușca?&lt;/strong&gt;&lt;br&gt;Propulsie mecanică cu arc; necesită armare manuală între focuri.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce accesorii sunt incluse în pachet?&lt;/strong&gt;&lt;br&gt;Laser, lunetă, încărcător pentru bile, dispozitiv de reducere a zgomotului detașabil, culată detașabilă/pliabilă, țintă și 800 bile incluse.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este raza efectivă de tragere?&lt;/strong&gt;&lt;br&gt;Interval estimat aprox. 20–25 m, conform descrierii.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Din ce material este construită pușca?&lt;/strong&gt;&lt;br&gt;Construcție din ABS, menționată în specificațiile produsului.&lt;/p&gt;</description>
     <price>85.25</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>5</amount>
+    <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
       <url>https://imge.pl/p/332695/n/c93dfc8b6e15e77c5a2a323ae9a6c4e9.jpg</url>
@@ -102373,7 +102375,7 @@
 &lt;p&gt;Albină interactivă din plastic, cu muzică, mișcare și LED-uri, ambalată în cutie originală; necesită 3 baterii AA (lipsesc).&lt;/p&gt;</description>
     <price>77.48</price>
     <currency>RON</currency>
-    <amount>54</amount>
+    <amount>53</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -106864,10 +106866,10 @@
 &lt;h2&gt;Conținutul setului&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Cățeluș interactiv Pomeranian (pluș)&lt;/li&gt;&lt;li&gt;Lesă de control – 85 cm&lt;/li&gt;&lt;li&gt;Acumulator încorporat&lt;/li&gt;&lt;li&gt;Încărcător USB&lt;/li&gt;&lt;li&gt;Ambalaj/folie de protecție&lt;/li&gt;&lt;/ul&gt;
 &lt;h2&gt;Specificații&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Lungime lesă: 85 cm&lt;/li&gt;&lt;li&gt;Alimentare: acumulator încorporat (încărcător USB inclus)&lt;/li&gt;&lt;li&gt;Curățare: nu se poate spăla; curățați cu o cârpă umedă&lt;/li&gt;&lt;li&gt;Sunete: lătrat și muzică (nu vorbește)&lt;/li&gt;&lt;li&gt;Funcționare sunete: pornesc automat în timpul jocului; nu pot fi dezactivate&lt;/li&gt;&lt;/ul&gt;
 &lt;p&gt;Jucărie interactivă tip cățeluș Pomeranian din pluș, care merge pe lesă, latră și redă muzică; include lesă de 85 cm, acumulator încorporat și încărcător USB.&lt;/p&gt;</description>
-    <price>122.67</price>
+    <price>155.26</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>8</amount>
+    <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
       <url>https://imge.pl/p/332695/n/bb5880a828c4d6b5e86323f468b8bb5e.jpg</url>
@@ -106880,6 +106882,7 @@
     </photos>
     <sku>PIES8117JASNY</sku>
     <gtin>5907182913348</gtin>
+    <discount_price>134.07</discount_price>
   </auction>
   <auction>
     <uniqueId>SL6651</uniqueId>
@@ -106917,7 +106920,7 @@
 &lt;p&gt;Figurină interactivă de pasăre, cu mișcări și sunet la reacție la zgomot, livrată cu bază tip colivie și cutie, necesită baterii și asamblare.&lt;/p&gt;</description>
     <price>77.48</price>
     <currency>RON</currency>
-    <amount>3</amount>
+    <amount>11</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -107980,7 +107983,7 @@
 &lt;p&gt;Set jucărie tractor cu încărcător și excavator, cu părți mobile și tracțiune, include accesorii și ambalaj original.&lt;/p&gt;</description>
     <price>41.91</price>
     <currency>RON</currency>
-    <amount>1</amount>
+    <amount>11</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -108032,8 +108035,8 @@
 &lt;p&gt;Consolă portabilă retro X7M, cu 500 jocuri încorporate, ecran color 3&amp;quot;, PAD pentru multiplayer și posibilitate de conectare la televizor prin cablu AV.&lt;/p&gt;</description>
     <price>124.07</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>11</amount>
+    <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
       <url>https://imge.pl/p/332695/n/c8d82a3751d93bd46cd599b3e4227023.jpg</url>
@@ -112115,7 +112118,7 @@
 &lt;p&gt;Set de 6 capete pentru coafat și machiaj cu accesorii colorate, ideal pentru dezvoltarea creativității și abilităților manuale la copii.&lt;/p&gt;</description>
     <price>446.30</price>
     <currency>RON</currency>
-    <amount>38</amount>
+    <amount>37</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -112248,7 +112251,7 @@
 &lt;p&gt;Set cu 3 puști de jucărie tip lunetist, manuale, din ABS, care trag săgeți din spumă și evacuează cartușe după fiecare foc; include 10 săgeți, 10 cartușe, magazin, lunetă și bipod.&lt;/p&gt;</description>
     <price>364.77</price>
     <currency>RON</currency>
-    <amount>10</amount>
+    <amount>9</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -112283,7 +112286,7 @@
 &lt;p&gt;Set cu 3 puști de jucărie tip lunetist, manuale, din ABS, care trag săgeți din spumă și evacuează cartușe după fiecare foc; include 10 săgeți, 10 cartușe, magazin, lunetă și bipod.&lt;/p&gt;</description>
     <price>364.77</price>
     <currency>RON</currency>
-    <amount>10</amount>
+    <amount>9</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -115378,7 +115381,7 @@
 &lt;p&gt;Set de 6 combine radiocomandate cu efect de ceață rece pe bază de apă, lumini LED, sunete de motor, elemente mobile și acumulator reîncărcabil 500 mAh.&lt;/p&gt;</description>
     <price>1064.35</price>
     <currency>RON</currency>
-    <amount>10</amount>
+    <amount>3</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
