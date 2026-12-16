@@ -1241,7 +1241,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Este produsul automat?&lt;/strong&gt;&lt;br&gt;Nu. Are acționare cu arc și necesită reîncărcare după fiecare foc.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce tip și calibru de bile folosește?&lt;/strong&gt;&lt;br&gt;Folosește bile din plastic 6 mm BB (conform descrierii).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce accesorii sunt incluse în pachet?&lt;/strong&gt;&lt;br&gt;Pachetul include laser, lunetă, amortizor (wkręcana lufa), încărcător pentru bile, țintă și set start de bile.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Din ce material este fabricată replica?&lt;/strong&gt;&lt;br&gt;Conform sursei, replica este realizată din ABS.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este viteza și raza de tragere?&lt;/strong&gt;&lt;br&gt;Viteza de ieșire este aprox. 180 FPS, iar raza aprox. 20-25 m (conform descrierii).&lt;/p&gt;</description>
     <price>123.10</price>
     <currency>RON</currency>
-    <amount>6</amount>
+    <amount>5</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/c6cf5876a0f2adeb23c7ecc9175f69f7.jpg</url>
@@ -11085,7 +11085,7 @@
 &lt;/section&gt;</description>
     <price>278.92</price>
     <currency>RON</currency>
-    <amount>55</amount>
+    <amount>54</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/42601de3a628a79c53c2b2028dc9b51e.png</url>
@@ -13732,7 +13732,7 @@
 </description>
     <price>93.34</price>
     <currency>RON</currency>
-    <amount>34</amount>
+    <amount>30</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/43d60d082aed01d68e9b49c694bcf350.jpg</url>
@@ -14015,7 +14015,7 @@
 </description>
     <price>108.92</price>
     <currency>RON</currency>
-    <amount>92</amount>
+    <amount>90</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/133aaf370fe8c1f4af62bf59c408bc61.jpg</url>
@@ -17941,7 +17941,7 @@
 </description>
     <price>185.42</price>
     <currency>RON</currency>
-    <amount>38</amount>
+    <amount>37</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/6be96c64965412aee957767e5c04d5f1.png</url>
@@ -22352,7 +22352,7 @@
 </description>
     <price>93.34</price>
     <currency>RON</currency>
-    <amount>34</amount>
+    <amount>30</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/f5e1bf4843b005d306b973d9da4f23d8.png</url>
@@ -30679,7 +30679,7 @@
 </description>
     <price>155.66</price>
     <currency>RON</currency>
-    <amount>56</amount>
+    <amount>55</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/1ce2ae40f71e270fd2748356ca11d378.jpg</url>
@@ -42093,7 +42093,7 @@
 </description>
     <price>84.38</price>
     <currency>RON</currency>
-    <amount>93</amount>
+    <amount>92</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/f3a38e95603456cbc88c3ade4d8c070f.jpg</url>
@@ -42981,7 +42981,7 @@
 </description>
     <price>123.10</price>
     <currency>RON</currency>
-    <amount>9</amount>
+    <amount>6</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/e58d5c8e6c259b0d442f8a5570d49a99.jpg</url>
@@ -44996,8 +44996,8 @@
 </description>
     <price>90.10</price>
     <currency>RON</currency>
-    <amount>1</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/544dd55bf246bffbcc0f8b840fdc5577.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/fa00f374cbae19a583683a8fa03438dc.jpg</url>
@@ -49393,7 +49393,7 @@
 </description>
     <price>216.59</price>
     <currency>RON</currency>
-    <amount>2</amount>
+    <amount>1</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/6a15acd84a0ebc5e2f313ecbee648098.jpg</url>
@@ -50436,7 +50436,7 @@
 </description>
     <price>101.13</price>
     <currency>RON</currency>
-    <amount>9</amount>
+    <amount>8</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/6c225dd61d45a06a2eefdeb34c0a3cc0.jpg</url>
@@ -74361,8 +74361,8 @@
 </description>
     <price>92.36</price>
     <currency>RON</currency>
-    <amount>2</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/85add384b4474dc3bcf004e3fdaa1c3c.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/2770fc22b6e8db360b1afb55965be1e3.jpg</url>
@@ -77574,7 +77574,7 @@
 &lt;/section&gt;</description>
     <price>57.07</price>
     <currency>RON</currency>
-    <amount>12</amount>
+    <amount>11</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/58eb810ac9f85887cd6612fe7618ed18.jpg</url>
@@ -79986,7 +79986,7 @@
 </description>
     <price>70.26</price>
     <currency>RON</currency>
-    <amount>2</amount>
+    <amount>1</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/8ac7ec34c490d1c6b663d7e65a88643f.jpg</url>
@@ -94815,7 +94815,7 @@
 </description>
     <price>77.75</price>
     <currency>RON</currency>
-    <amount>9</amount>
+    <amount>7</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/a5f082e82e76b334acd0490541b5c6a0.jpg</url>
@@ -97484,7 +97484,7 @@
 &lt;p&gt;Fierăstrău jucărie cu lanț din gumă rotativ și sunete realiste, alimentat cu 3xAA (neincluse), destinat copiilor de la 3 ani; ambalaj potrivit pentru cadou.&lt;/p&gt;</description>
     <price>82.44</price>
     <currency>RON</currency>
-    <amount>53</amount>
+    <amount>51</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -97514,7 +97514,7 @@
 &lt;p&gt;Set complet: tractor telecomandat cu remorcă HDS și braț cu clește rotativ pentru transport lemne, cu lumină, sunet și acumulator inclus.&lt;/p&gt;</description>
     <price>155.66</price>
     <currency>RON</currency>
-    <amount>50</amount>
+    <amount>47</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -107870,7 +107870,7 @@
 &lt;p&gt;Ferăstrău-jucărie sigur și realist, cu lanț de gumă mobil, sunete tematice și design ușor de folosit; se livrează într-un ambalaj potrivit pentru cadou.&lt;/p&gt;</description>
     <price>86.29</price>
     <currency>RON</currency>
-    <amount>2</amount>
+    <amount>1</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -111820,7 +111820,7 @@
 &lt;p&gt;Cățeluș interactiv pe lesă cu mișcări realiste și efecte sonore; control facil prin lesă. Necesită 3 baterii AA (neincluse).&lt;/p&gt;</description>
     <price>155.80</price>
     <currency>RON</currency>
-    <amount>48</amount>
+    <amount>47</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -112108,7 +112108,7 @@
 &lt;p&gt;Set de 6 capete pentru coafat și machiaj cu accesorii colorate, ideal pentru dezvoltarea creativității și abilităților manuale la copii.&lt;/p&gt;</description>
     <price>447.86</price>
     <currency>RON</currency>
-    <amount>21</amount>
+    <amount>20</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -114632,8 +114632,8 @@
 &lt;p&gt;Set practic pentru joacă creativă și antrenarea abilităților de coafat, livrat complet cu perie, agrafe, elastice și bijuterii.&lt;/p&gt;</description>
     <price>268.35</price>
     <currency>RON</currency>
-    <amount>10</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <brand>SklepLolki</brand>
     <photos>
       <url>https://imge.pl/p/332695/n/ea0eeb40054ea2558d93cf1eef0946f7.jpg</url>
