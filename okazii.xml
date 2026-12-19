@@ -1784,8 +1784,8 @@
 </description>
     <price>109.30</price>
     <currency>RON</currency>
-    <amount>1</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/cf0fef7263252b1d80cc11e4d4b7faf0.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/82fefccc2c3b8969d33d9192a38b46af.jpg</url>
@@ -8237,7 +8237,7 @@
 </description>
     <price>93.66</price>
     <currency>RON</currency>
-    <amount>19</amount>
+    <amount>18</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/eea931a3bcd5088bb7ad6343f44d0c39.jpg</url>
@@ -10391,7 +10391,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Ce este inclus în pachet?&lt;/strong&gt;&lt;br&gt;Pușcă AK, încărcător pentru bile, laser, 1000 bile 6 mm, țintă și ambalaj (folie).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este calibru bilelor incluse?&lt;/strong&gt;&lt;br&gt;6 mm.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Din ce material este construit produsul?&lt;/strong&gt;&lt;br&gt;Materialul specificat: compozit ABS.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Cum este acționată pușca/pistolul?&lt;/strong&gt;&lt;br&gt;Acționare cu arc; după fiecare tragere este necesară reîncărcarea.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este raza estimată de utilizare?&lt;/strong&gt;&lt;br&gt;15-20 m (conform specificațiilor).&lt;/p&gt;</description>
     <price>78.03</price>
     <currency>RON</currency>
-    <amount>2</amount>
+    <amount>1</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/074e9f7b49b5c9fad9a42920f86fa37e.jpg</url>
@@ -14223,7 +14223,7 @@
 </description>
     <price>93.66</price>
     <currency>RON</currency>
-    <amount>43</amount>
+    <amount>42</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/2e4fbe4e5d5de6098b514e4320bc32ed.jpg</url>
@@ -14321,7 +14321,7 @@
 </description>
     <price>101.48</price>
     <currency>RON</currency>
-    <amount>13</amount>
+    <amount>12</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/43d60d082aed01d68e9b49c694bcf350.jpg</url>
@@ -16920,7 +16920,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Ce tip de bile folosește?&lt;/strong&gt;&lt;br&gt;Bile de gel biodegradabile, diametru menționat 7–8 mm; se prepară prin hidratare 3–4 ore.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Este inclus un acumulator și cum se încarcă?&lt;/strong&gt;&lt;br&gt;Da, setul include acumulator și cablu USB pentru încărcare.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce accesorii sunt incluse?&lt;/strong&gt;&lt;br&gt;Lunetă, amortizor, două încărcătoare pentru bile (clasic și disc), ochelari de protecție, acumulator și cablu USB.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Se poate folosi în mod automat?&lt;/strong&gt;&lt;br&gt;Da, produsul are mod automat confirmat în descriere.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Există recomandări de siguranță?&lt;/strong&gt;&lt;br&gt;Nu se țintește spre oameni sau animale; setul include ochelari de protecție.&lt;/p&gt;</description>
     <price>201.71</price>
     <currency>RON</currency>
-    <amount>33</amount>
+    <amount>31</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/a2c4cc5508d403b22a6b0b05bafcabe0.png</url>
@@ -23338,7 +23338,7 @@
 </description>
     <price>101.48</price>
     <currency>RON</currency>
-    <amount>13</amount>
+    <amount>12</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/f5e1bf4843b005d306b973d9da4f23d8.png</url>
@@ -44909,7 +44909,7 @@
 </description>
     <price>123.53</price>
     <currency>RON</currency>
-    <amount>5</amount>
+    <amount>4</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/e58d5c8e6c259b0d442f8a5570d49a99.jpg</url>
@@ -53272,7 +53272,7 @@
 </description>
     <price>156.35</price>
     <currency>RON</currency>
-    <amount>13</amount>
+    <amount>12</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/4badc55ad2e78a7c8138fc66bee7cbb0.jpg</url>
@@ -71116,7 +71116,7 @@
 </description>
     <price>93.66</price>
     <currency>RON</currency>
-    <amount>99</amount>
+    <amount>96</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/7a084e8737afadea5d8d2ef0fcee0174.jpg</url>
@@ -98513,7 +98513,7 @@
 &lt;/section&gt;</description>
     <price>78.03</price>
     <currency>RON</currency>
-    <amount>12</amount>
+    <amount>11</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/f2a3973e0e1d2c6a64274c45b88ae0e5.jpg</url>
@@ -100559,7 +100559,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Ce bile sunt compatibile cu pistolul?&lt;/strong&gt;&lt;br&gt;Pistolul este compatibil cu bile de 6 mm, conform descrierii.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Câte bile încap în încărcător?&lt;/strong&gt;&lt;br&gt;Încărcătorul are capacitatea de 11 bile.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Pistolul este durabil?&lt;/strong&gt;&lt;br&gt;Descrierea menționează o construcție metalică care asigură durabilitate.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este greutatea și lungimea pistolului?&lt;/strong&gt;&lt;br&gt;Greutate: 300g; Lungime: 16 cm.&lt;/p&gt;</description>
     <price>86.19</price>
     <currency>RON</currency>
-    <amount>3</amount>
+    <amount>2</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -100957,7 +100957,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Câte bile sunt incluse?&lt;/strong&gt;&lt;br&gt;În set este inclus un set start de aproximativ 1000 bile de gel.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce tip de alimentare folosește?&lt;/strong&gt;&lt;br&gt;Acumulator li-ion 14500/500mAh 7,4V și încărcător USB sunt incluse.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este raza estimată de tragere?&lt;/strong&gt;&lt;br&gt;Raza estimată este de aproximativ 15 metri.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Din ce material este realizată pușca?&lt;/strong&gt;&lt;br&gt;Materialul carcasei este ABS.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Există protecție pentru ochi în pachet?&lt;/strong&gt;&lt;br&gt;Da, setul include ochelari de protecție.&lt;/p&gt;</description>
     <price>101.48</price>
     <currency>RON</currency>
-    <amount>7</amount>
+    <amount>6</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -102018,7 +102018,7 @@
 &lt;p&gt;Tanc radiocomandat mare, robust, cu turelă rotativă, efecte luminoase și sonore, autonomie până la 40 minute și încărcare USB; include telecomandă, acumulator și încărcător.&lt;/p&gt;</description>
     <price>154.64</price>
     <currency>RON</currency>
-    <amount>25</amount>
+    <amount>24</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -102716,7 +102716,7 @@
 &lt;p&gt;Autobuz troleibuz articulat CITY 1:16 cu sunet, lumină LED albastră, uși mobile și tracțiune pull-back; disponibil în trei culori.&lt;/p&gt;</description>
     <price>107.89</price>
     <currency>RON</currency>
-    <amount>29</amount>
+    <amount>26</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -103220,8 +103220,8 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Ce bile sunt compatibile cu pistolul?&lt;/strong&gt;&lt;br&gt;Pistolul funcționează cu bile de 6mm, conform descrierii.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Câte bile sunt incluse în pachet?&lt;/strong&gt;&lt;br&gt;Sunt incluse 800 bile 6mm.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Din ce material este realizat pistolul?&lt;/strong&gt;&lt;br&gt;Descrierea specifică o construcție metalică.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este greutatea și lungimea pistolului?&lt;/strong&gt;&lt;br&gt;Greutate 400g; lungime 20 cm.&lt;/p&gt;</description>
     <price>92.25</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>1</amount>
+    <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
       <url>https://imge.pl/p/332695/n/040d5ddcd9b56b6533ab8b8f2dc01ea8.jpg</url>
@@ -107752,7 +107752,7 @@
 &lt;p&gt;Albină interactivă din plastic, cu muzică, mișcare și LED-uri, ambalată în cutie originală; necesită 3 baterii AA (lipsesc).&lt;/p&gt;</description>
     <price>78.03</price>
     <currency>RON</currency>
-    <amount>25</amount>
+    <amount>24</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -112454,7 +112454,7 @@
 &lt;p&gt;Set de două figurine păsări cântătoare, cu părți mobile și spațiu pentru pixuri, livrate cu bază tematică și cutie; necesită 3 baterii AA 1.5V (neincluse).&lt;/p&gt;</description>
     <price>78.03</price>
     <currency>RON</currency>
-    <amount>20</amount>
+    <amount>19</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -112578,7 +112578,7 @@
 &lt;p&gt;Pușcă de jucărie mare cu sunet, lumină și vibrație; funcționează cu 3×AA (baterii nu sunt incluse), confecționată din plastic.&lt;/p&gt;</description>
     <price>51.15</price>
     <currency>RON</currency>
-    <amount>7</amount>
+    <amount>6</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -113831,8 +113831,8 @@
 &lt;p&gt;Set complet cu lansator automat și 20 săgeți din spumă, ideal pentru joacă și antrenament țintire.&lt;/p&gt;</description>
     <price>78.03</price>
     <currency>RON</currency>
-    <amount>1</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <brand>SklepLolki</brand>
     <photos>
       <url>https://imge.pl/p/332695/n/1f08f97a6943a0453e010edfc06d5ac9.jpg</url>
@@ -117889,7 +117889,7 @@
 &lt;p&gt;Cățeluș interactiv pe lesă cu mișcări realiste și efecte sonore; control facil prin lesă. Necesită 3 baterii AA (neincluse).&lt;/p&gt;</description>
     <price>186.07</price>
     <currency>RON</currency>
-    <amount>10</amount>
+    <amount>9</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -120955,7 +120955,7 @@
 &lt;p&gt;Pachet de 5 tancuri RC 1:16 cu turelă rotativă, efecte luminoase și sonore, telecomandă 2,4 GHz, autonomie până la 40 minute și încărcare USB.&lt;/p&gt;</description>
     <price>742.29</price>
     <currency>RON</currency>
-    <amount>5</amount>
+    <amount>4</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
