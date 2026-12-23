@@ -8019,8 +8019,8 @@
 </description>
     <price>155.12</price>
     <currency>RON</currency>
-    <amount>1</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/1df5be4cd25074cc685af7e9d2a1d5c1.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/f2489b342d22ec3ceaae75866ce49dda.jpg</url>
@@ -8448,8 +8448,8 @@
 </description>
     <price>155.12</price>
     <currency>RON</currency>
-    <amount>1</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/009cecab33af426bffba5d101d9f56ac.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/7777e51825934415b9934f4d82ae19e7.jpg</url>
@@ -14320,8 +14320,8 @@
 </description>
     <price>101.69</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>2</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/43d60d082aed01d68e9b49c694bcf350.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/cd2b5f9132863682f029920b40505d30.jpg</url>
@@ -23337,8 +23337,8 @@
 </description>
     <price>101.69</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>2</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/f5e1bf4843b005d306b973d9da4f23d8.png</url>
       <url>https://upload.cdn.baselinker.com/products/18310/e750b1a2a3c999ba20cf656ffd82d004.png</url>
@@ -23848,7 +23848,7 @@
 </description>
     <price>82.31</price>
     <currency>RON</currency>
-    <amount>10</amount>
+    <amount>9</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/5877282836d544b2e4c5e12249db3385.jpg</url>
@@ -36237,8 +36237,8 @@
 </description>
     <price>45.44</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>1</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/17c40e99cad5f14badbe6260b7064fd6.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/e3d050310755a5e1bc5695894e7d3343.jpg</url>
@@ -43803,7 +43803,7 @@
 </description>
     <price>78.18</price>
     <currency>RON</currency>
-    <amount>36</amount>
+    <amount>37</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/67b8b91513a48e3df70406b3463153e7.jpg</url>
@@ -51443,7 +51443,7 @@
 </description>
     <price>186.45</price>
     <currency>RON</currency>
-    <amount>26</amount>
+    <amount>27</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/c7a5a57dd7c16d6ed4856c178a8e117a.jpg</url>
@@ -57134,8 +57134,8 @@
 &lt;/section&gt;</description>
     <price>186.45</price>
     <currency>RON</currency>
-    <amount>0</amount>
-    <in_stock>0</in_stock>
+    <amount>1</amount>
+    <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/5b92b7481c4e24284d9a2cefb7bbbf3c.jpg</url>
       <url>https://upload.cdn.baselinker.com/products/18310/14e5df072708747da0b5b9eb6c1e69a8.jpg</url>
@@ -64298,7 +64298,7 @@
 </description>
     <price>78.18</price>
     <currency>RON</currency>
-    <amount>3</amount>
+    <amount>4</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/ce11d2f89a58f085b0107e58e9696120.jpg</url>
@@ -71115,7 +71115,7 @@
 </description>
     <price>93.85</price>
     <currency>RON</currency>
-    <amount>53</amount>
+    <amount>54</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/7a084e8737afadea5d8d2ef0fcee0174.jpg</url>
@@ -81687,7 +81687,7 @@
 </description>
     <price>109.52</price>
     <currency>RON</currency>
-    <amount>1</amount>
+    <amount>2</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/5fdff3e08a68731ef23b3dd7db98d914.jpg</url>
@@ -83979,7 +83979,7 @@
 &lt;/section&gt;</description>
     <price>80.50</price>
     <currency>RON</currency>
-    <amount>6</amount>
+    <amount>5</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/12de644d82b891d70381f55f5e4cc97f.jpg</url>
@@ -102017,7 +102017,7 @@
 &lt;p&gt;Tanc radiocomandat mare, robust, cu turelă rotativă, efecte luminoase și sonore, autonomie până la 40 minute și încărcare USB; include telecomandă, acumulator și încărcător.&lt;/p&gt;</description>
     <price>154.96</price>
     <currency>RON</currency>
-    <amount>14</amount>
+    <amount>15</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -102297,7 +102297,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Cât timp ține acumulatorul la o încărcare?&lt;/strong&gt;&lt;br&gt;În sarcina sursei: permite câteva ore de utilizare, în funcție de intensitatea utilizării.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Pot folosi alte bile?&lt;/strong&gt;&lt;br&gt;Se recomandă utilizarea exclusivă a bilelor gel 7-8 mm pentru funcționare corectă.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sunt incluse ochelari de protecție?&lt;/strong&gt;&lt;br&gt;Nu, setul nu conține ochelari de protecție; se recomandă utilizarea lor.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Cum funcționează amortizorul luminos?&lt;/strong&gt;&lt;br&gt;Amortizorul are iluminare încorporată care creează un efect vizual de culoare portocalie în timpul tragerii.&lt;/p&gt;</description>
     <price>88.12</price>
     <currency>RON</currency>
-    <amount>73</amount>
+    <amount>74</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -102339,7 +102339,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Cât timp ține acumulatorul la o încărcare?&lt;/strong&gt;&lt;br&gt;În sarcina sursei: permite câteva ore de utilizare, în funcție de intensitatea utilizării.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Pot folosi alte bile?&lt;/strong&gt;&lt;br&gt;Se recomandă utilizarea exclusivă a bilelor gel 7-8 mm pentru funcționare corectă.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sunt incluse ochelari de protecție?&lt;/strong&gt;&lt;br&gt;Nu, setul nu conține ochelari de protecție; se recomandă utilizarea lor.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Cum funcționează amortizorul luminos?&lt;/strong&gt;&lt;br&gt;Amortizorul are iluminare încorporată care creează un efect vizual de culoare portocalie în timpul tragerii.&lt;/p&gt;</description>
     <price>86.02</price>
     <currency>RON</currency>
-    <amount>73</amount>
+    <amount>74</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -103303,7 +103303,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Câte bile sunt într-un recipient?&lt;/strong&gt;&lt;br&gt;Fiecare recipient conține 700 bucăți; pachetul conține 5 recipiente (3500 buc).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce culori primesc?&lt;/strong&gt;&lt;br&gt;Culorile sunt trimise aleatoriu.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sunt potrivite pentru pistol sau pușcă?&lt;/strong&gt;&lt;br&gt;Produsul este destinat pentru pistol sau pușcă; vânzătorul recomandă verificarea compatibilității cu modelul dvs.&lt;/p&gt;</description>
     <price>78.18</price>
     <currency>RON</currency>
-    <amount>80</amount>
+    <amount>81</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -109818,7 +109818,7 @@
 &lt;p&gt;Mașină acrobatică RC bidirecțională, cu rotații 360°, LED și sunet, autonomie mare și încărcare USB; include telecomandă, acumulator 3,7V 500 mAh și ambalaj original.&lt;/p&gt;</description>
     <price>92.44</price>
     <currency>RON</currency>
-    <amount>7</amount>
+    <amount>6</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -112790,8 +112790,8 @@
 &lt;p&gt;Replică metalică pliabilă 4 în 1, cu sistem Hop-Up și mecanism pe arc; include set complet de muniție și granat cu 800 bile plastice de 6 mm.&lt;/p&gt;</description>
     <price>140.86</price>
     <currency>RON</currency>
-    <amount>2</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <brand>SklepLolki</brand>
     <photos>
       <url>https://imge.pl/p/332695/n/cb0842fb6e8f5632cbdb6b56ef432ea8.jpg</url>
@@ -117400,7 +117400,7 @@
 &lt;p&gt;Pisoi interactiv pe lesă, cu buton pentru pornire/oprire, ce merge, mișcă coada și emite sunete; include lesă cu buton.&lt;/p&gt;</description>
     <price>125.19</price>
     <currency>RON</currency>
-    <amount>1</amount>
+    <amount>2</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -118238,7 +118238,7 @@
 &lt;p&gt;Set de 6 capete pentru coafat și machiaj cu accesorii colorate, ideal pentru dezvoltarea creativității și abilităților manuale la copii.&lt;/p&gt;</description>
     <price>450.34</price>
     <currency>RON</currency>
-    <amount>8</amount>
+    <amount>9</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -120953,7 +120953,7 @@
 &lt;p&gt;Pachet de 5 tancuri RC 1:16 cu turelă rotativă, efecte luminoase și sonore, telecomandă 2,4 GHz, autonomie până la 40 minute și încărcare USB.&lt;/p&gt;</description>
     <price>743.81</price>
     <currency>RON</currency>
-    <amount>2</amount>
+    <amount>3</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -124259,7 +124259,7 @@
 &lt;p&gt;Puști de jucărie cu bile de gel, efecte luminoase și accesorii.&lt;/p&gt;</description>
     <price>170.31</price>
     <currency>RON</currency>
-    <amount>36</amount>
+    <amount>37</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -124300,7 +124300,7 @@
 &lt;p&gt;Puști de jucărie cu bile de gel, efecte luminoase și accesorii.&lt;/p&gt;</description>
     <price>170.31</price>
     <currency>RON</currency>
-    <amount>36</amount>
+    <amount>37</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
