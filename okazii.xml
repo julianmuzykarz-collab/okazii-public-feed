@@ -1479,7 +1479,7 @@
 </description>
     <price>116.28</price>
     <currency>RON</currency>
-    <amount>91</amount>
+    <amount>90</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/2783bcf01646f2a9c6c3f92207b24490.jpg</url>
@@ -20991,7 +20991,7 @@
 </description>
     <price>60.92</price>
     <currency>RON</currency>
-    <amount>7</amount>
+    <amount>6</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/b2e2d885ae440a71053e8d6edbd6f6b3.jpg</url>
@@ -52688,7 +52688,7 @@
 </description>
     <price>100.34</price>
     <currency>RON</currency>
-    <amount>6</amount>
+    <amount>5</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/6c225dd61d45a06a2eefdeb34c0a3cc0.jpg</url>
@@ -54103,7 +54103,7 @@
 </description>
     <price>85.99</price>
     <currency>RON</currency>
-    <amount>25</amount>
+    <amount>24</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/fc2fd9de8cd7b67cfb34f734f1413c2b.jpg</url>
@@ -55630,7 +55630,7 @@
 </description>
     <price>84.78</price>
     <currency>RON</currency>
-    <amount>30</amount>
+    <amount>29</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/869be59e47debf3f169e7703b3366f45.jpg</url>
@@ -68941,7 +68941,7 @@
 &lt;/section&gt;</description>
     <price>121.44</price>
     <currency>RON</currency>
-    <amount>69</amount>
+    <amount>68</amount>
     <in_stock>1</in_stock>
     <photos>
       <url>https://upload.cdn.baselinker.com/products/18310/2def8f337ce432387ee80caec26b8bc7.jpg</url>
@@ -100608,7 +100608,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Ce este inclus în pachet?&lt;/strong&gt;&lt;br&gt;Pușcă/pistol, încărcător pentru bile, dispozitiv de ochire laser, țintă și 1000 bile din plastic 6 mm.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este sistemul de propulsie?&lt;/strong&gt;&lt;br&gt;Mecanism cu arc; produsul funcționează 1 armare = 1 tragere.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce performanță are?&lt;/strong&gt;&lt;br&gt;Sursa menționează 200 FPS și o rază de 25-30 m.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Este laserul reglabil/detașabil?&lt;/strong&gt;&lt;br&gt;Da, sursa menționează că laserul poate fi detașat sau reglat.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Din ce material este produsul?&lt;/strong&gt;&lt;br&gt;Sursa menționează &amp;#x27;metal&amp;#x27;.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Care este capacitatea încărcătorului?&lt;/strong&gt;&lt;br&gt;Capacitatea încărcătorului nu este specificată în sursa produsului.&lt;/p&gt;</description>
     <price>64.92</price>
     <currency>RON</currency>
-    <amount>15</amount>
+    <amount>14</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -100976,7 +100976,7 @@
 &lt;h2&gt;Întrebări frecvente&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Din ce material este realizat pistolul?&lt;/strong&gt;&lt;br&gt;Corp și zăvor metalice, culoare neagră.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce tip de muniție folosește?&lt;/strong&gt;&lt;br&gt;Bile plastic 6 mm BB, conforme descrierii produsului.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Cum funcționează mecanismul?&lt;/strong&gt;&lt;br&gt;Mecanism cu arc; pistolul trebuie reîncărcat (tensionat) după fiecare tragere.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ce accesorii sunt incluse?&lt;/strong&gt;&lt;br&gt;Încărcător pentru bile, set start bile (număr neprecizat), țintă hârtie și cutie.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sunt incluse baterii?&lt;/strong&gt;&lt;br&gt;În descriere nu sunt menționate baterii.&lt;/p&gt;</description>
     <price>99.14</price>
     <currency>RON</currency>
-    <amount>14</amount>
+    <amount>13</amount>
     <in_stock>1</in_stock>
     <brand>SklepLolki</brand>
     <photos>
@@ -127152,8 +127152,8 @@
 &lt;p&gt;Seturi de construcție cu tematică militară, pentru joacă și expunere.&lt;/p&gt;</description>
     <price>609.90</price>
     <currency>RON</currency>
-    <amount>1</amount>
-    <in_stock>1</in_stock>
+    <amount>0</amount>
+    <in_stock>0</in_stock>
     <brand>SklepLolki</brand>
     <photos>
       <url>https://imge.pl/p/332695/n/3bbb2a5fb1c83393ab128a58ba04a9e0.jpg</url>
@@ -127802,6 +127802,13 @@
     </photos>
     <sku>ZESTAW3KARABINSHOTGUN800GRATIS</sku>
     <gtin>5906651804118</gtin>
+    <return>
+      <accept>1</accept>
+      <days>14</days>
+      <method>1</method>
+      <cost>2</cost>
+      <details>Retur in 14 zile de la primirea coletului.</details>
+    </return>
   </auction>
   <auction>
     <uniqueId>SL9790</uniqueId>
@@ -127837,6 +127844,13 @@
     </photos>
     <sku>ZESTAW6KARABINSHOTGUN800GRATIS</sku>
     <gtin>5906651817774</gtin>
+    <return>
+      <accept>1</accept>
+      <days>14</days>
+      <method>1</method>
+      <cost>2</cost>
+      <details>Retur in 14 zile de la primirea coletului.</details>
+    </return>
   </auction>
   <auction>
     <uniqueId>SL9900</uniqueId>
@@ -127872,5 +127886,12 @@
     </photos>
     <sku>ZESTAW6F6288B</sku>
     <gtin>5906651826523</gtin>
+    <return>
+      <accept>1</accept>
+      <days>14</days>
+      <method>1</method>
+      <cost>2</cost>
+      <details>Retur in 14 zile de la primirea coletului.</details>
+    </return>
   </auction>
 </okazii>
